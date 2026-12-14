@@ -8,6 +8,27 @@ Researches competitors and builds conversion-focused service cards as HTML and J
 
 An **Agent Skill**: a `SKILL.md` file with instructions, plus helper files (`references/`, `scripts/`, `assets/`). It follows the open [Agent Skills](https://agentskills.io) format, so it works with any AI agent or LLM, not one vendor. The agent loads it only when your request matches. The skill's instructions are written in Arabic; the agent answers in your language.
 
+## Features
+
+- Builds service cards (the boxes that present each service) designed to get clicked.
+- Based on proven conversion principles: clear benefit, proof, one call to action.
+- Checks how competitors present the same service first.
+- Outputs a ready HTML component, then reviews its quality.
+
+## Example prompts
+
+Just ask in plain language, in any language. For example:
+
+> Make a service card for 'solar panel installation'
+
+> Rewrite my service cards so people actually click them
+
+> Create 6 cards for a roofing company's homepage
+
+## What you get
+
+Card copy plus a ready-to-paste HTML component.
+
 ## Install
 
 **Any coding agent** (Claude Code, OpenAI Codex, Gemini CLI, Cursor, GitHub Copilot, Windsurf and more), one command:
@@ -39,6 +60,8 @@ MIT.
 <div dir="rtl">
 
 ## بالعربي
+
+بتعمل كروت خدمات مقنعة بتنكبس، مع كود HTML جاهز.
 
 هاي سكل (Agent Skill) بتشتغل مع أي وكيل ذكاء اصطناعي أو أي LLM، مو بس Claude. ركّبها بأمر واحد: `npx skills add ahmadabushaar/service-cards-conversion-builder-Skill`، أو انسخ محتوى `SKILL.md` كتعليمات للموديل اللي بتستعملو.
 
